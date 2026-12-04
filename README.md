@@ -2,7 +2,7 @@
 
 > Detects who invited each new member through invite links, records successful invites and members who left, and shows per-member stats plus a top 10 leaderboard by net invites.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-invites-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_invites_bot.zip)
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-invites-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/discord-invites-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
