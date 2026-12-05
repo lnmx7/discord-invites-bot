@@ -16,6 +16,13 @@
 5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
 6. Use `/invites` to view a member's stats and `/inviteleaderboard` for the top 10
 
+```bash
+# Install packages command
+npm install
+# Run command
+node index.js
+```
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً وانسخ التوكن و Application ID، وضعهما في `.env` بعد نسخ `.env.example`
