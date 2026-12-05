@@ -8,6 +8,14 @@
 **Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Invites` `Analytics` `Growth`
 
+## 🚀 Setup
+1. Download the project and extract it, then install Node.js 18 or newer
+2. Create a bot and copy the token and Application ID, and put them in `.env` after copying `.env.example`
+3. In the Developer Portal, enable the Privileged Gateway Intent: Server Members Intent
+4. Invite the bot with the `bot` and `applications.commands` scopes, plus the Manage Server permission so it can read invites
+5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
+6. Use `/invites` to view a member's stats and `/inviteleaderboard` for the top 10
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً وانسخ التوكن و Application ID، وضعهما في `.env` بعد نسخ `.env.example`
