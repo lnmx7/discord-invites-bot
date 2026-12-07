@@ -2,7 +2,7 @@
 
 > Detects who invited each new member through invite links, records successful invites and members who left, and shows per-member stats plus a top 10 leaderboard by net invites.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-invites-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/discord-invites-bot/archive/refs/heads/main.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-invites-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/discord-invites-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -38,6 +38,6 @@ node index.js
 بوت يعرف من دعا كل عضو جديد عبر روابط الدعوة، ويسجل الدعوات الناجحة والمغادرين، ويعرض إحصائيات كل عضو وأفضل 10 حسب الصافي. مناسب لمسابقات الدعوات وتحفيز نمو السيرفر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-invites-bot/releases)
